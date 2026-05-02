@@ -1,0 +1,606 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CA6A45CD2F522EB4000B5098 /* newOrbSpeechController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA6A45CC2F522EB4000B5098 /* newOrbSpeechController.swift */; };
+		CA6A45D12F52774E000B5098 /* newOrbIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA6A45D02F52774E000B5098 /* newOrbIntent.swift */; };
+		CA6A45D32F527751000B5098 /* newOrbAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA6A45D22F527751000B5098 /* newOrbAction.swift */; };
+		CA6A45D52F527764000B5098 /* newOrbIntentRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA6A45D42F527764000B5098 /* newOrbIntentRouter.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CA1DAC352F2FCE4800E00F6F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CA1DAC1D2F2FCE4700E00F6F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CA1DAC242F2FCE4700E00F6F;
+			remoteInfo = Solena;
+		};
+		CA1DAC3F2F2FCE4800E00F6F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CA1DAC1D2F2FCE4700E00F6F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CA1DAC242F2FCE4700E00F6F;
+			remoteInfo = Solena;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		CA1DAC252F2FCE4700E00F6F /* Solena.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Solena.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CA1DAC342F2FCE4800E00F6F /* SolenaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SolenaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CA1DAC3E2F2FCE4800E00F6F /* SolenaUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SolenaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CA6A45CC2F522EB4000B5098 /* newOrbSpeechController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = newOrbSpeechController.swift; sourceTree = "<group>"; };
+		CA6A45D02F52774E000B5098 /* newOrbIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = newOrbIntent.swift; sourceTree = "<group>"; };
+		CA6A45D22F527751000B5098 /* newOrbAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = newOrbAction.swift; sourceTree = "<group>"; };
+		CA6A45D42F527764000B5098 /* newOrbIntentRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = newOrbIntentRouter.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		CA1DAC272F2FCE4700E00F6F /* Solena */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Solena;
+			sourceTree = "<group>";
+		};
+		CA1DAC372F2FCE4800E00F6F /* SolenaTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SolenaTests;
+			sourceTree = "<group>";
+		};
+		CA1DAC412F2FCE4800E00F6F /* SolenaUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SolenaUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CA1DAC222F2FCE4700E00F6F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA1DAC312F2FCE4800E00F6F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA1DAC3B2F2FCE4800E00F6F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CA1DAC1C2F2FCE4700E00F6F = {
+			isa = PBXGroup;
+			children = (
+				CA1DAC272F2FCE4700E00F6F /* Solena */,
+				CA1DAC372F2FCE4800E00F6F /* SolenaTests */,
+				CA1DAC412F2FCE4800E00F6F /* SolenaUITests */,
+				CA1DAC262F2FCE4700E00F6F /* Products */,
+				CA6A45CC2F522EB4000B5098 /* newOrbSpeechController.swift */,
+				CA6A45D02F52774E000B5098 /* newOrbIntent.swift */,
+				CA6A45D22F527751000B5098 /* newOrbAction.swift */,
+				CA6A45D42F527764000B5098 /* newOrbIntentRouter.swift */,
+			);
+			sourceTree = "<group>";
+		};
+		CA1DAC262F2FCE4700E00F6F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CA1DAC252F2FCE4700E00F6F /* Solena.app */,
+				CA1DAC342F2FCE4800E00F6F /* SolenaTests.xctest */,
+				CA1DAC3E2F2FCE4800E00F6F /* SolenaUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CA1DAC242F2FCE4700E00F6F /* Solena */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CA1DAC482F2FCE4800E00F6F /* Build configuration list for PBXNativeTarget "Solena" */;
+			buildPhases = (
+				CA1DAC212F2FCE4700E00F6F /* Sources */,
+				CA1DAC222F2FCE4700E00F6F /* Frameworks */,
+				CA1DAC232F2FCE4700E00F6F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CA1DAC272F2FCE4700E00F6F /* Solena */,
+			);
+			name = Solena;
+			packageProductDependencies = (
+			);
+			productName = Solena;
+			productReference = CA1DAC252F2FCE4700E00F6F /* Solena.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CA1DAC332F2FCE4800E00F6F /* SolenaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CA1DAC4B2F2FCE4800E00F6F /* Build configuration list for PBXNativeTarget "SolenaTests" */;
+			buildPhases = (
+				CA1DAC302F2FCE4800E00F6F /* Sources */,
+				CA1DAC312F2FCE4800E00F6F /* Frameworks */,
+				CA1DAC322F2FCE4800E00F6F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CA1DAC362F2FCE4800E00F6F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CA1DAC372F2FCE4800E00F6F /* SolenaTests */,
+			);
+			name = SolenaTests;
+			packageProductDependencies = (
+			);
+			productName = SolenaTests;
+			productReference = CA1DAC342F2FCE4800E00F6F /* SolenaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		CA1DAC3D2F2FCE4800E00F6F /* SolenaUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CA1DAC4E2F2FCE4800E00F6F /* Build configuration list for PBXNativeTarget "SolenaUITests" */;
+			buildPhases = (
+				CA1DAC3A2F2FCE4800E00F6F /* Sources */,
+				CA1DAC3B2F2FCE4800E00F6F /* Frameworks */,
+				CA1DAC3C2F2FCE4800E00F6F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CA1DAC402F2FCE4800E00F6F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CA1DAC412F2FCE4800E00F6F /* SolenaUITests */,
+			);
+			name = SolenaUITests;
+			packageProductDependencies = (
+			);
+			productName = SolenaUITests;
+			productReference = CA1DAC3E2F2FCE4800E00F6F /* SolenaUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CA1DAC1D2F2FCE4700E00F6F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					CA1DAC242F2FCE4700E00F6F = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					CA1DAC332F2FCE4800E00F6F = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = CA1DAC242F2FCE4700E00F6F;
+					};
+					CA1DAC3D2F2FCE4800E00F6F = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = CA1DAC242F2FCE4700E00F6F;
+					};
+				};
+			};
+			buildConfigurationList = CA1DAC202F2FCE4700E00F6F /* Build configuration list for PBXProject "Solena" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CA1DAC1C2F2FCE4700E00F6F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CA1DAC262F2FCE4700E00F6F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CA1DAC242F2FCE4700E00F6F /* Solena */,
+				CA1DAC332F2FCE4800E00F6F /* SolenaTests */,
+				CA1DAC3D2F2FCE4800E00F6F /* SolenaUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CA1DAC232F2FCE4700E00F6F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA1DAC322F2FCE4800E00F6F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA1DAC3C2F2FCE4800E00F6F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CA1DAC212F2FCE4700E00F6F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CA6A45CD2F522EB4000B5098 /* newOrbSpeechController.swift in Sources */,
+				CA6A45D12F52774E000B5098 /* newOrbIntent.swift in Sources */,
+				CA6A45D52F527764000B5098 /* newOrbIntentRouter.swift in Sources */,
+				CA6A45D32F527751000B5098 /* newOrbAction.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA1DAC302F2FCE4800E00F6F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA1DAC3A2F2FCE4800E00F6F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CA1DAC362F2FCE4800E00F6F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CA1DAC242F2FCE4700E00F6F /* Solena */;
+			targetProxy = CA1DAC352F2FCE4800E00F6F /* PBXContainerItemProxy */;
+		};
+		CA1DAC402F2FCE4800E00F6F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CA1DAC242F2FCE4700E00F6F /* Solena */;
+			targetProxy = CA1DAC3F2F2FCE4800E00F6F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		CA1DAC462F2FCE4800E00F6F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = R7QK5XK68S;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CA1DAC472F2FCE4800E00F6F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = R7QK5XK68S;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CA1DAC492F2FCE4800E00F6F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R7QK5XK68S;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Solena uses the microphone so you can talk to the orb.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Solena uses speech recognition to transcribe your voice into text.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.harrisonhamilton.Solena;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CA1DAC4A2F2FCE4800E00F6F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R7QK5XK68S;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Solena uses the microphone so you can talk to the orb.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Solena uses speech recognition to transcribe your voice into text.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.harrisonhamilton.Solena;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CA1DAC4C2F2FCE4800E00F6F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R7QK5XK68S;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.harrisonhamilton.SolenaTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Solena.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Solena";
+			};
+			name = Debug;
+		};
+		CA1DAC4D2F2FCE4800E00F6F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R7QK5XK68S;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.harrisonhamilton.SolenaTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Solena.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Solena";
+			};
+			name = Release;
+		};
+		CA1DAC4F2F2FCE4800E00F6F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R7QK5XK68S;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.harrisonhamilton.SolenaUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Solena;
+			};
+			name = Debug;
+		};
+		CA1DAC502F2FCE4800E00F6F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R7QK5XK68S;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.harrisonhamilton.SolenaUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Solena;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CA1DAC202F2FCE4700E00F6F /* Build configuration list for PBXProject "Solena" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CA1DAC462F2FCE4800E00F6F /* Debug */,
+				CA1DAC472F2FCE4800E00F6F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CA1DAC482F2FCE4800E00F6F /* Build configuration list for PBXNativeTarget "Solena" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CA1DAC492F2FCE4800E00F6F /* Debug */,
+				CA1DAC4A2F2FCE4800E00F6F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CA1DAC4B2F2FCE4800E00F6F /* Build configuration list for PBXNativeTarget "SolenaTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CA1DAC4C2F2FCE4800E00F6F /* Debug */,
+				CA1DAC4D2F2FCE4800E00F6F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CA1DAC4E2F2FCE4800E00F6F /* Build configuration list for PBXNativeTarget "SolenaUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CA1DAC4F2F2FCE4800E00F6F /* Debug */,
+				CA1DAC502F2FCE4800E00F6F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CA1DAC1D2F2FCE4700E00F6F /* Project object */;
+}
